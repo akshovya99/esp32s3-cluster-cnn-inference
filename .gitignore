@@ -1,0 +1,12 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+__pycache__/
+*.pyc
+*.bak
+*.zip
+export/
+bench_A
+bench_B

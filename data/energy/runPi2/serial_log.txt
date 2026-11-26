@@ -1,0 +1,18 @@
+02:27:58.177  Raspberry Pi power test, model B: idle 1 s, busy 300 s, gap 30 s
+02:27:58.178    next phase starts in 30 s
+02:28:03.194    next phase starts in 25 s
+02:28:08.213    next phase starts in 20 s
+02:28:13.266    next phase starts in 15 s
+02:28:18.275    next phase starts in 10 s
+02:28:23.517    next phase starts in 5 s
+02:28:28.314  POWER phase=IDLE workers=0 START (read meter now)
+02:28:29.323  POWER phase=IDLE workers=0 END (read meter now) | elapsed 1009 ms | inferences 0 | errors 0
+02:28:29.326    next phase starts in 30 s
+02:28:34.431    next phase starts in 25 s
+02:28:39.481    next phase starts in 20 s
+02:28:44.388    next phase starts in 15 s
+02:28:49.425    next phase starts in 10 s
+02:28:54.437    next phase starts in 5 s
+02:28:59.452  POWER phase=SINGLE workers=0 START (read meter now)
+02:34:05.554  POWER phase=SINGLE workers=0 END (read meter now) | elapsed 306091 ms | inferences 9900 | errors 0
+02:34:05.559  POWER test done

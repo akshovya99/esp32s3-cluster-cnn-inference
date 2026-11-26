@@ -1,0 +1,5 @@
+pc_time,n,phase,workers,kind,firmware_line
+00:18:56.692,1,IDLE,0,START,POWER phase=IDLE workers=0 START (read meter now)
+00:28:56.768,1,IDLE,0,END,POWER phase=IDLE workers=0 END (read meter now) | elapsed 600099 ms | inferences 0 | errors 0
+00:29:26.759,2,SINGLE,0,START,POWER phase=SINGLE workers=0 START (read meter now)
+00:39:27.632,2,SINGLE,0,END,POWER phase=SINGLE workers=0 END (read meter now) | elapsed 600880 ms | inferences 406 | errors 0

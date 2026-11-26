@@ -1,0 +1,200 @@
+00:18:24.897  ESP-ROM:esp32s3-20210327
+00:18:24.897  Build:Mar 27 2021
+00:18:24.897  rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+00:18:24.897  SPIWP:0xee
+00:18:24.898  mode:DIO, clock div:1
+00:18:24.898  load:0x3fce2820,len:0x14f0
+00:18:24.898  load:0x403c8700,len:0xde4
+00:18:24.898  load:0x403cb700,len:0x2f58
+00:18:24.898  entry 0x403c8904
+00:18:24.919  I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+00:18:24.919  I (25) boot: compile time Nov 24 2026 02:36:49
+00:18:24.919  I (25) boot: Multicore bootloader
+00:18:24.919  I (25) boot: chip revision: v0.2
+00:18:24.919  I (27) boot: efuse block revision: v1.4
+00:18:24.928  I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+00:18:24.942  I (35) boot.esp32s3: SPI Mode       : DIO
+00:18:24.942  I (39) boot.esp32s3: SPI Flash Size : 2MB
+00:18:24.942  I (42) boot: Enabling RNG early entropy source...
+00:18:24.942  I (47) boot: Partition Table:
+00:18:24.942  I (50) boot: ## Label            Usage          Type ST Offset   Length
+00:18:24.964  I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+00:18:24.964  I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+00:18:24.964  I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+00:18:24.964  I (75) boot: End of partition table
+00:18:25.013  I (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=31ea8h (204456) map
+00:18:25.013  I (123) esp_image: segment 1: paddr=00041ed0 vaddr=3fc92200 size=03244h ( 12868) load
+00:18:25.013  I (127) esp_image: segment 2: paddr=0004511c vaddr=40374000 size=0aefch ( 44796) load
+00:18:25.044  I (138) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=16ba4h ( 93092) map
+00:18:25.044  I (155) esp_image: segment 4: paddr=00066bcc vaddr=4037eefc size=032b8h ( 12984) load
+00:18:25.044  I (158) esp_image: segment 5: paddr=00069e8c vaddr=50000000 size=00024h (    36) load
+00:18:25.073  I (165) boot: Loaded app from partition at offset 0x10000
+00:18:25.073  I (165) boot: Disabling RNG early entropy source...
+00:18:25.073  I (180) cpu_start: Multicore app
+00:18:25.073  I (189) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+00:18:25.073  I (189) cpu_start: Pro cpu start user code
+00:18:25.095  I (189) cpu_start: cpu freq: 160000000 Hz
+00:18:25.095  I (191) app_init: Application information:
+00:18:25.095  I (195) app_init: Project name:     spi_coordinator
+00:18:25.095  I (199) app_init: App version:      1
+00:18:25.095  I (203) app_init: Compile time:     Nov 24 2026 02:36:29
+00:18:25.117  I (208) app_init: ELF file SHA256:  ed6ba90f8...
+00:18:25.117  I (212) app_init: ESP-IDF:          v6.1
+00:18:25.117  I (216) efuse_init: Min chip rev:     v0.0
+00:18:25.117  I (220) efuse_init: Max chip rev:     v0.99 
+00:18:25.117  I (224) efuse_init: Chip rev:         v0.2
+00:18:25.117  I (227) heap_init: Initializing. RAM available for dynamic allocation:
+00:18:25.139  I (234) heap_init: At 3FC98640 len 000510D0 (324 KiB): RAM
+00:18:25.139  I (239) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+00:18:25.139  I (244) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+00:18:25.139  I (249) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+00:18:25.161  I (255) spi_flash: detected chip: boya
+00:18:25.161  I (258) spi_flash: flash io: dio
+00:18:25.161  W (261) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+00:18:25.189  I (274) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+00:18:25.189  I (280) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+00:18:25.189  I (287) main_task: Started on CPU0
+00:18:25.189  I (305) main_task: Calling app_main()
+00:18:25.704  SPI cluster inference, model B at 20000000 Hz: channels 24/48/96, 8 golden images, 10 inferences per run
+00:18:25.704  READY idle levels W1 W2 W3: 0 0 0 | free heap 192080 B
+00:18:26.688    next phase starts in 30 s
+00:18:31.686    next phase starts in 25 s
+00:18:36.689    next phase starts in 20 s
+00:18:41.693    next phase starts in 15 s
+00:18:46.682    next phase starts in 10 s
+00:18:51.695    next phase starts in 5 s
+00:18:56.692  POWER phase=IDLE workers=0 START (read meter now)
+00:28:56.768  POWER phase=IDLE workers=0 END (read meter now) | elapsed 600099 ms | inferences 0 | errors 0
+00:28:56.769    next phase starts in 30 s
+00:29:01.772    next phase starts in 25 s
+00:29:06.768    next phase starts in 20 s
+00:29:11.759    next phase starts in 15 s
+00:29:16.761    next phase starts in 10 s
+00:29:21.767    next phase starts in 5 s
+00:29:26.759  POWER phase=SINGLE workers=0 START (read meter now)
+00:29:28.252  single inf 1479727 us
+00:29:28.252  single inf 1479727 us
+00:29:35.640  single inf 1479569 us
+00:29:43.046  single inf 1479595 us
+00:29:50.436  single inf 1479603 us
+00:29:57.845  single inf 1479605 us
+00:29:57.845  single inf 1479605 us
+00:30:05.240  single inf 1479580 us
+00:30:12.643  single inf 1479600 us
+00:30:20.039  single inf 1479583 us
+00:30:27.437  single inf 1479585 us
+00:30:27.437  single inf 1479585 us
+00:30:34.835  single inf 1479569 us
+00:30:42.242  single inf 1479595 us
+00:30:49.639  single inf 1479603 us
+00:30:57.041  single inf 1479605 us
+00:30:57.041  single inf 1479605 us
+00:31:04.444  single inf 1479580 us
+00:31:11.833  single inf 1479600 us
+00:31:19.241  single inf 1479583 us
+00:31:26.633  single inf 1479595 us
+00:31:26.633  single inf 1479595 us
+00:31:34.044  single inf 1479569 us
+00:31:41.431  single inf 1479595 us
+00:31:48.841  single inf 1479603 us
+00:31:56.239  single inf 1479605 us
+00:31:56.239  single inf 1479605 us
+00:32:03.639  single inf 1479580 us
+00:32:11.042  single inf 1479600 us
+00:32:18.436  single inf 1479583 us
+00:32:25.836  single inf 1479595 us
+00:32:25.836  single inf 1479595 us
+00:32:33.236  single inf 1479569 us
+00:32:40.638  single inf 1479595 us
+00:32:48.038  single inf 1479603 us
+00:32:55.435  single inf 1479605 us
+00:32:55.435  single inf 1479605 us
+00:33:02.830  single inf 1479580 us
+00:33:10.240  single inf 1479600 us
+00:33:17.628  single inf 1479583 us
+00:33:25.032  single inf 1479595 us
+00:33:25.032  single inf 1479595 us
+00:33:32.435  single inf 1479569 us
+00:33:39.837  single inf 1479595 us
+00:33:47.226  single inf 1479603 us
+00:33:54.634  single inf 1479605 us
+00:33:54.635  single inf 1479605 us
+00:34:02.029  single inf 1479580 us
+00:34:09.430  single inf 1479600 us
+00:34:16.831  single inf 1479583 us
+00:34:24.231  single inf 1479595 us
+00:34:24.231  single inf 1479595 us
+00:34:31.628  single inf 1479569 us
+00:34:39.036  single inf 1479595 us
+00:34:46.424  single inf 1479603 us
+00:34:53.829  single inf 1479605 us
+00:34:53.829  single inf 1479605 us
+00:35:01.229  single inf 1479580 us
+00:35:08.630  single inf 1479600 us
+00:35:16.023  single inf 1479583 us
+00:35:23.430  single inf 1479595 us
+00:35:23.431  single inf 1479595 us
+00:35:30.821  single inf 1479569 us
+00:35:38.229  single inf 1479595 us
+00:35:45.621  single inf 1479603 us
+00:35:53.028  single inf 1479605 us
+00:35:53.028  single inf 1479605 us
+00:36:00.433  single inf 1479580 us
+00:36:07.824  single inf 1479600 us
+00:36:15.231  single inf 1479583 us
+00:36:22.628  single inf 1479595 us
+00:36:22.628  single inf 1479595 us
+00:36:30.019  single inf 1479569 us
+00:36:37.419  single inf 1479595 us
+00:36:44.821  single inf 1479603 us
+00:36:52.223  single inf 1479605 us
+00:36:52.223  single inf 1479605 us
+00:36:59.626  single inf 1479580 us
+00:37:07.030  single inf 1479600 us
+00:37:14.429  single inf 1479583 us
+00:37:21.833  single inf 1479595 us
+00:37:21.833  single inf 1479595 us
+00:37:29.223  single inf 1479569 us
+00:37:36.622  single inf 1479595 us
+00:37:44.016  single inf 1479603 us
+00:37:51.425  single inf 1479605 us
+00:37:51.425  single inf 1479605 us
+00:37:58.825  single inf 1479580 us
+00:38:06.216  single inf 1479589 us
+00:38:13.617  single inf 1479583 us
+00:38:21.026  single inf 1479595 us
+00:38:21.026  single inf 1479595 us
+00:38:28.426  single inf 1479569 us
+00:38:35.815  single inf 1479595 us
+00:38:43.219  single inf 1479603 us
+00:38:50.623  single inf 1479605 us
+00:38:50.623  single inf 1479605 us
+00:38:58.026  single inf 1479580 us
+00:39:05.420  single inf 1479600 us
+00:39:12.813  single inf 1479583 us
+00:39:20.228  single inf 1479595 us
+00:39:20.228  single inf 1479595 us
+00:39:27.632  single inf 1479569 us
+00:39:27.632  POWER phase=SINGLE workers=0 END (read meter now) | elapsed 600880 ms | inferences 406 | errors 0
+00:39:27.640    next phase starts in 30 s
+00:39:32.619    next phase starts in 25 s
+00:39:37.616    next phase starts in 20 s
+00:39:42.627    next phase starts in 15 s
+00:39:47.623    next phase starts in 10 s
+00:39:52.616    next phase starts in 5 s
+00:40:18.107  phase 2: SETUP FAILED
+00:40:18.108    next phase starts in 30 s
+00:40:23.103    next phase starts in 25 s
+00:40:28.107    next phase starts in 20 s
+00:40:33.104    next phase starts in 15 s
+00:40:38.112    next phase starts in 10 s
+00:40:43.107    next phase starts in 5 s
+00:41:29.090  phase 3: SETUP FAILED
+00:41:29.090    next phase starts in 30 s
+00:41:34.085    next phase starts in 25 s
+00:41:39.079    next phase starts in 20 s
+00:41:44.082    next phase starts in 15 s
+00:41:49.093    next phase starts in 10 s
+00:41:54.092    next phase starts in 5 s
+00:43:00.557  phase 4: SETUP FAILED
+00:43:00.558  POWER test done

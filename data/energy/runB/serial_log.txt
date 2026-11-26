@@ -1,0 +1,100 @@
+15:20:30.528  ESP-ROM:esp32s3-20210327
+15:20:30.528  Build:Mar 27 2021
+15:20:30.528  rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+15:20:30.528  SPIWP:0xee
+15:20:30.529  mode:DIO, clock div:1
+15:20:30.529  load:0x3fce2820,len:0x14f0
+15:20:30.529  load:0x403c8700,len:0xde4
+15:20:30.529  load:0x403cb700,len:0x2f58
+15:20:30.529  entry 0x403c8904
+15:20:30.550  I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+15:20:30.550  I (25) boot: compile time Nov 24 2026 02:36:49
+15:20:30.550  I (25) boot: Multicore bootloader
+15:20:30.551  I (25) boot: chip revision: v0.2
+15:20:30.551  I (27) boot: efuse block revision: v1.4
+15:20:30.560  I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+15:20:30.573  I (35) boot.esp32s3: SPI Mode       : DIO
+15:20:30.573  I (39) boot.esp32s3: SPI Flash Size : 2MB
+15:20:30.573  I (42) boot: Enabling RNG early entropy source...
+15:20:30.573  I (47) boot: Partition Table:
+15:20:30.573  I (50) boot: ## Label            Usage          Type ST Offset   Length
+15:20:30.594  I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+15:20:30.594  I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+15:20:30.595  I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+15:20:30.595  I (75) boot: End of partition table
+15:20:30.644  I (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=31e88h (204424) map
+15:20:30.644  I (123) esp_image: segment 1: paddr=00041eb0 vaddr=3fc92200 size=03244h ( 12868) load
+15:20:30.644  I (127) esp_image: segment 2: paddr=000450fc vaddr=40374000 size=0af1ch ( 44828) load
+15:20:30.675  I (138) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=16ea4h ( 93860) map
+15:20:30.675  I (155) esp_image: segment 4: paddr=00066ecc vaddr=4037ef1c size=03298h ( 12952) load
+15:20:30.675  I (158) esp_image: segment 5: paddr=0006a16c vaddr=50000000 size=00024h (    36) load
+15:20:30.704  I (165) boot: Loaded app from partition at offset 0x10000
+15:20:30.704  I (165) boot: Disabling RNG early entropy source...
+15:20:30.704  I (180) cpu_start: Multicore app
+15:20:30.704  I (189) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+15:20:30.704  I (189) cpu_start: Pro cpu start user code
+15:20:30.726  I (190) cpu_start: cpu freq: 160000000 Hz
+15:20:30.726  I (191) app_init: Application information:
+15:20:30.726  I (195) app_init: Project name:     spi_coordinator
+15:20:30.726  I (200) app_init: App version:      1
+15:20:30.726  I (203) app_init: Compile time:     Nov 24 2026 02:36:29
+15:20:30.748  I (208) app_init: ELF file SHA256:  3be2d6577...
+15:20:30.748  I (212) app_init: ESP-IDF:          v6.1
+15:20:30.748  I (216) efuse_init: Min chip rev:     v0.0
+15:20:30.748  I (220) efuse_init: Max chip rev:     v0.99 
+15:20:30.748  I (224) efuse_init: Chip rev:         v0.2
+15:20:30.748  I (228) heap_init: Initializing. RAM available for dynamic allocation:
+15:20:30.771  I (234) heap_init: At 3FC98640 len 000510D0 (324 KiB): RAM
+15:20:30.771  I (239) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+15:20:30.771  I (244) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+15:20:30.771  I (249) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+15:20:30.793  I (256) spi_flash: detected chip: boya
+15:20:30.793  I (258) spi_flash: flash io: dio
+15:20:30.793  W (261) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+15:20:30.820  I (274) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+15:20:30.820  I (280) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+15:20:30.820  I (287) main_task: Started on CPU0
+15:20:30.820  I (305) main_task: Calling app_main()
+15:20:31.335  SPI cluster inference, model B at 20000000 Hz: channels 24/48/96, 8 golden images, 10 inferences per run
+15:20:31.335  READY idle levels W1 W2 W3: 1 1 1 | free heap 192080 B
+15:20:32.327    next phase starts in 30 s
+15:20:37.313    next phase starts in 25 s
+15:20:42.319    next phase starts in 20 s
+15:20:47.328    next phase starts in 15 s
+15:20:52.312    next phase starts in 10 s
+15:20:57.324    next phase starts in 5 s
+15:21:02.325  POWER phase=IDLE workers=0 START (read meter now)
+15:31:02.398  POWER phase=IDLE workers=0 END (read meter now) | elapsed 600099 ms | inferences 0 | errors 0
+15:31:02.400    next phase starts in 30 s
+15:31:07.394    next phase starts in 25 s
+15:31:12.391    next phase starts in 20 s
+15:31:17.386    next phase starts in 15 s
+15:31:22.392    next phase starts in 10 s
+15:31:27.399    next phase starts in 5 s
+15:31:32.392  POWER phase=SINGLE workers=0 START (read meter now)
+15:41:32.521  POWER phase=SINGLE workers=0 END (read meter now) | elapsed 600140 ms | inferences 148 | errors 0
+15:41:32.524    next phase starts in 30 s
+15:41:37.509    next phase starts in 25 s
+15:41:42.502    next phase starts in 20 s
+15:41:47.503    next phase starts in 15 s
+15:41:52.501    next phase starts in 10 s
+15:41:57.511    next phase starts in 5 s
+15:42:02.565  POWER phase=CLUSTER workers=1 START (read meter now)
+15:52:03.273  POWER phase=CLUSTER workers=1 END (read meter now) | elapsed 600732 ms | inferences 492 | errors 0
+15:52:03.276    next phase starts in 30 s
+15:52:08.259    next phase starts in 25 s
+15:52:13.271    next phase starts in 20 s
+15:52:18.264    next phase starts in 15 s
+15:52:23.262    next phase starts in 10 s
+15:52:28.258    next phase starts in 5 s
+15:52:33.315  POWER phase=CLUSTER workers=2 START (read meter now)
+16:02:33.623  POWER phase=CLUSTER workers=2 END (read meter now) | elapsed 600328 ms | inferences 879 | errors 0
+16:02:33.625    next phase starts in 30 s
+16:02:38.612    next phase starts in 25 s
+16:02:43.617    next phase starts in 20 s
+16:02:48.607    next phase starts in 15 s
+16:02:53.607    next phase starts in 10 s
+16:02:58.613    next phase starts in 5 s
+16:03:03.671  POWER phase=CLUSTER workers=3 START (read meter now)
+16:13:03.801  POWER phase=CLUSTER workers=3 END (read meter now) | elapsed 600156 ms | inferences 1133 | errors 0
+16:13:03.803  POWER test done

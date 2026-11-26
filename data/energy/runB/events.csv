@@ -1,0 +1,11 @@
+pc_time,n,phase,workers,kind,firmware_line
+15:21:02.325,1,IDLE,0,START,POWER phase=IDLE workers=0 START (read meter now)
+15:31:02.398,1,IDLE,0,END,POWER phase=IDLE workers=0 END (read meter now) | elapsed 600099 ms | inferences 0 | errors 0
+15:31:32.392,2,SINGLE,0,START,POWER phase=SINGLE workers=0 START (read meter now)
+15:41:32.521,2,SINGLE,0,END,POWER phase=SINGLE workers=0 END (read meter now) | elapsed 600140 ms | inferences 148 | errors 0
+15:42:02.565,3,CLUSTER,1,START,POWER phase=CLUSTER workers=1 START (read meter now)
+15:52:03.273,3,CLUSTER,1,END,POWER phase=CLUSTER workers=1 END (read meter now) | elapsed 600732 ms | inferences 492 | errors 0
+15:52:33.315,4,CLUSTER,2,START,POWER phase=CLUSTER workers=2 START (read meter now)
+16:02:33.623,4,CLUSTER,2,END,POWER phase=CLUSTER workers=2 END (read meter now) | elapsed 600328 ms | inferences 879 | errors 0
+16:03:03.671,5,CLUSTER,3,START,POWER phase=CLUSTER workers=3 START (read meter now)
+16:13:03.801,5,CLUSTER,3,END,POWER phase=CLUSTER workers=3 END (read meter now) | elapsed 600156 ms | inferences 1133 | errors 0
